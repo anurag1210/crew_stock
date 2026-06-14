@@ -104,18 +104,10 @@ Both tools are built as **CrewAI `BaseTool` subclasses** with Pydantic input sch
 ## Project Structure
 
 ```
-finstock-agent/
-├── app.py                  # Streamlit UI — main entry point
-├── agents.py               # Agent definitions (analyst + writer)
-├── tasks.py                # Task definitions and dependencies
-├── crew.py                 # Crew assembly and kickoff
-├── tools/
-│   ├── __init__.py
-│   ├── stock_search.py     # StockNewsSearch — SerpAPI integration
-│   └── yahoo_finance.py    # YahooFinanceData — yfinance integration
-├── config.py               # LLM initialisation, environment setup
-├── requirements.txt
-└── README.md
+## Project Structure
+app.py          # Main application — agents, tools, tasks, and UI
+README.md
+requirements.txt
 ```
 
 ---
